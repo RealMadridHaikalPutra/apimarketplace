@@ -1,10 +1,59 @@
+# Core FastAPI Dependencies
 fastapi==0.104.1
 uvicorn[standard]==0.24.0
-httpx==0.25.2
 pydantic==2.5.0
 pydantic-settings==2.1.0
+
+# HTTP and Async Support
+httpx==0.25.2
+aiohttp==3.9.1
+
+# Environment and Configuration
 python-dotenv==1.0.0
 python-multipart==0.0.6
+
+# Database and Storage
 aiosqlite==0.19.0
-cryptography==41.0.8
+sqlalchemy==2.0.23
+alembic==1.13.1
+
+# Security and Authentication
+cryptography==46.0.3
 python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Data Processing and Validation
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Caching (Optional)
+redis==5.0.1
+hiredis==2.2.3
+
+# Logging and Monitoring
+structlog==23.2.0
+
+# Development and Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
+isort==5.12.0
+flake8==6.1.0
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.4.8
+
+# Marketplace-Specific Dependencies
+# (Add more as needed for specific marketplace integrations)
+
+# Optional Cloud Storage
+boto3==1.34.0  # AWS S3
+google-cloud-storage==2.10.0  # Google Cloud Storage
+
+# Optional Email Support  
+sendgrid==6.10.0
+smtplib2==0.2.1
+
+# Performance Monitoring (Optional)
+prometheus-client==0.19.0
